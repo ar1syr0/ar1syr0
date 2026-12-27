@@ -41,7 +41,7 @@ I connect business systems for a living, then build tools, automations and home-
 
 #### 🧠 AI & automation
 
-**🩹 [Herodicus](https://github.com/ar1syr0/Herodicus)** · Offline-first, safety-gated first aid assistant built to run on an 8GB MacBook Air. Red-flag emergencies bypass the LLM entirely via a 0ms regex gate for instant 999 steps; routine questions pull from local PDF manuals with citations, or refuse cleanly if it's out of scope. Built right after my RAG & Agentic AI course, because cloud APIs and first aid don't mix.
+**🩹 [Herodicus](https://github.com/ar1syr0/Herodicus)** · Offline-first, safety-gated first aid assistant built to run on an 8GB MacBook Air. Red-flag emergencies bypass the LLM entirely via a 0ms regex gate for instant 999 steps; routine questions pull from local PDF manuals with citations, or refuse cleanly if it's out of scope. Built right after my RAG & Agentic AI course, because cloud APIs and first aid don't mix. (proof of concept)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white) ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=flat) ![Gradio](https://img.shields.io/badge/Gradio-F97316?style=flat)
 

@@ -41,6 +41,10 @@ I connect business systems for a living, then build tools, automations and home-
 
 #### 🧠 AI & automation
 
+**🩹 [Herodicus](https://github.com/ar1syr0/Herodicus)** · Offline-first, safety-gated first aid assistant built to run on an 8GB MacBook Air. Red-flag emergencies bypass the LLM entirely via a 0ms regex gate for instant 999 steps; routine questions pull from local PDF manuals with citations, or refuse cleanly if it's out of scope. Built right after my RAG & Agentic AI course, because cloud APIs and first aid don't mix.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white) ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=flat) ![Gradio](https://img.shields.io/badge/Gradio-F97316?style=flat)
+
 **🤖 [Hermes Agent fleet](https://github.com/ar1syr0/Hermes)** · Four agents on Hermes Agent: a manager, plus analyst, engineer and ops, each on a different model and provider. The manager has no terminal and no file access on purpose, so delegating is the only thing it can do. Some would call that realistic. Shared task board, controlled from Telegram.
 
 ![Hermes Agent](https://img.shields.io/badge/Hermes_Agent-555555?style=flat) ![Multi-agent](https://img.shields.io/badge/Multi--agent-6E40C9?style=flat) ![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat&logo=telegram&logoColor=white)
@@ -75,7 +79,7 @@ I connect business systems for a living, then build tools, automations and home-
 
 *Officially qualified to say "let's take that offline".*
 
-![CSPO](https://img.shields.io/badge/CSPO-Scrum_Alliance-009FDA?style=flat) ![CSM](https://img.shields.io/badge/CSM-Scrum_Alliance-009FDA?style=flat) ![Google PM](https://img.shields.io/badge/Google-Project_Management-4285F4?style=flat&logo=google&logoColor=white) ![Google BI](https://img.shields.io/badge/Google-Business_Intelligence-4285F4?style=flat&logo=google&logoColor=white) ![Google DA](https://img.shields.io/badge/Google-Data_Analytics-4285F4?style=flat&logo=google&logoColor=white)
+![IBM](https://img.shields.io/badge/IBM-RAG_%26_Agentic_AI-054ADA?style=flat&logo=ibm&logoColor=white) ![CSPO](https://img.shields.io/badge/CSPO-Scrum_Alliance-009FDA?style=flat) ![CSM](https://img.shields.io/badge/CSM-Scrum_Alliance-009FDA?style=flat) ![Google PM](https://img.shields.io/badge/Google-Project_Management-4285F4?style=flat&logo=google&logoColor=white) ![Google BI](https://img.shields.io/badge/Google-Business_Intelligence-4285F4?style=flat&logo=google&logoColor=white) ![Google DA](https://img.shields.io/badge/Google-Data_Analytics-4285F4?style=flat&logo=google&logoColor=white)
 
 ---
 
